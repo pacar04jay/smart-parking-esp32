@@ -99,6 +99,9 @@ char pass[] = "YOUR_WIFI_PASSWORD";
 
 ---
 
+## Link Google Drive
+https://drive.google.com/file/d/1yhmaPyjVWWd9nTvUs8P6eyaDwpeF0Tqv/view?usp=drivesdk
+
 ## Author
 
 Romauli — Teknik Komputer, Politeknik Negeri Medan
